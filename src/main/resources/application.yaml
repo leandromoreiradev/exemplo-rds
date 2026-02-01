@@ -1,0 +1,17 @@
+spring:
+  application:
+    name: exemple-rds-aws
+
+
+  datasource:
+    url: jdbc:mysql://javatechie-db.co5kuwui4ujk.us-east-1.rds.amazonaws.com:3306/javatechie
+    username: admin
+    password: ${PASSWORD}
+    driver-class-name: com.mysql.cj.jdbc.Driver
+
+  jpa:
+    hibernate:
+      ddl-auto: validate
+    show-sql: true
+
+
